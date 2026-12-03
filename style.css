@@ -786,6 +786,89 @@ body {
   background: #e2493a;
 }
 
+.author-section {
+  background: linear-gradient(135deg, #f4f4fc 0%, #efeffa 55%, #f4f4fc 100%);
+  padding: 64px 32px;
+}
+
+.author-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.author-box {
+  background: #e9e6fc;
+  border-radius: 36px 36px 96px 36px;
+  padding: 0 64px 0 36px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.author-media {
+  flex: 0 0 340px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.author-photo {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  left: 70px;
+  display: block;
+}
+
+.author-content {
+  flex: 1;
+  max-width: 470px;
+  padding: 58px 0 62px;
+  align-self: center;
+}
+
+.author-title {
+  font-size: 36px;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #2f3042;
+  margin-bottom: 22px;
+}
+
+.author-text {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #55586e;
+  margin-bottom: 18px;
+}
+
+.author-text strong {
+  color: #2f3042;
+  font-weight: 700;
+}
+
+.author-btn {
+  margin-top: 14px;
+  min-width: 196px;
+  height: 50px;
+  padding: 0 32px;
+  border: none;
+  border-radius: 26px 8px 26px 26px;
+  background: #5247ff;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.author-btn:hover {
+  background: #4236f5;
+}
+
 
 
 
@@ -1233,5 +1316,50 @@ body {
     height: 54px;
     border-radius: 30px 10px 30px 30px;
     font-size: 15px;
+  }
+
+  .author-section {
+    padding: 0;
+    background: #e9e6fc;
+  }
+
+  .author-container {
+    max-width: 100%;
+  }
+
+  .author-box {
+    background: transparent;
+    border-radius: 0;
+    padding: 40px 20px 48px;
+    display: block;
+  }
+
+  .author-media {
+    display: none;
+  }
+
+  .author-content {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .author-title {
+    font-size: 28px;
+    line-height: 1.24;
+    margin-bottom: 22px;
+  }
+
+  .author-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+  }
+
+  .author-btn {
+    width: 100%;
+    height: 62px;
+    border-radius: 34px 10px 34px 34px;
+    font-size: 17px;
+    margin-top: 10px;
   }
 }
