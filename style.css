@@ -414,6 +414,63 @@ body {
   color: #343548;
   max-width: 470px;
 }
+.benefits-section {
+  background: linear-gradient(135deg, #f4f4fc 0%, #efeffa 55%, #f4f4fc 100%);
+  padding: 64px 32px 76px;
+}
+
+.benefits-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.benefits-title {
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #2f3042;
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 18px;
+}
+
+.benefits-subtitle {
+  font-size: 16px;
+  line-height: 1.45;
+  color: #8f93ab;
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 54px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 54px 36px;
+}
+
+.benefit-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.benefit-img {
+  width: auto;
+  max-width: 170px;
+  height: 135px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 22px;
+}
+
+.benefit-text {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #7d8199;
+  max-width: 240px;
+}
 
 
 
@@ -618,5 +675,38 @@ body {
     line-height: 1.45;
     color: #4a4d63;
     max-width: 340px;
+  }
+  .benefits-section {
+    padding: 44px 16px 56px;
+  }
+
+  .benefits-title {
+    font-size: 24px;
+    line-height: 1.28;
+    margin-bottom: 14px;
+  }
+
+  .benefits-subtitle {
+    font-size: 15px;
+    line-height: 1.42;
+    max-width: 340px;
+    margin-bottom: 38px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px 18px;
+  }
+
+  .benefit-img {
+    max-width: 120px;
+    height: 105px;
+    margin-bottom: 16px;
+  }
+
+  .benefit-text {
+    font-size: 13px;
+    line-height: 1.38;
+    max-width: 165px;
   }
 }
