@@ -697,6 +697,96 @@ body {
 }
 
 
+.tools-section {
+  background: linear-gradient(135deg, #f4f4fc 0%, #efeffa 55%, #f4f4fc 100%);
+  padding: 64px 32px 76px;
+}
+
+.tools-container {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.tools-title {
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #2f3042;
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 18px;
+}
+
+.tools-subtitle {
+  font-size: 16px;
+  line-height: 1.45;
+  color: #8f93ab;
+  text-align: center;
+  max-width: 580px;
+  margin: 0 auto 48px;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 48px;
+}
+
+.tool-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 26px 40px;
+  box-shadow: 0 10px 28px rgba(78, 70, 255, 0.04);
+}
+
+.tool-icon {
+  width: 68px;
+  height: 54px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 32px;
+}
+
+.tool-text {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #5c5f75;
+  text-align: left;
+}
+
+.tools-bottom-text {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #8f93ab;
+  text-align: center;
+  max-width: 540px;
+  margin: 0 auto 30px;
+}
+
+.tools-btn-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.tools-btn {
+  min-width: 220px;
+  height: 50px;
+  padding: 0 34px;
+  border: none;
+  border-radius: 26px 8px 26px 26px;
+  background: #f25849;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tools-btn:hover {
+  background: #e2493a;
+}
+
+
 
 
 
@@ -1085,5 +1175,63 @@ body {
 
   .price-media {
     display: none;
+  }
+
+  .tools-section {
+    padding: 44px 16px 56px;
+  }
+
+  .tools-title {
+    font-size: 24px;
+    line-height: 1.28;
+    max-width: 340px;
+    margin-bottom: 14px;
+  }
+
+  .tools-subtitle {
+    font-size: 14.5px;
+    line-height: 1.45;
+    max-width: 320px;
+    margin-bottom: 32px;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 36px;
+  }
+
+  .tool-card {
+    padding: 32px 24px 36px;
+    border-radius: 18px;
+  }
+
+  .tool-icon {
+    width: 74px;
+    height: 58px;
+    margin-bottom: 26px;
+  }
+
+  .tool-text {
+    font-size: 14px;
+    line-height: 1.48;
+    text-align: center;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .tools-bottom-text {
+    font-size: 14px;
+    line-height: 1.48;
+    max-width: 320px;
+    margin-bottom: 26px;
+  }
+
+  .tools-btn {
+    width: 100%;
+    max-width: 340px;
+    height: 54px;
+    border-radius: 30px 10px 30px 30px;
+    font-size: 15px;
   }
 }
