@@ -1,0 +1,252 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f3f7;
+  color: #252636;
+}
+
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #eceef5;
+}
+
+.header-top {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.logo-box {
+  width: 140px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.slogan {
+  font-size: 14px;
+  line-height: 1.35;
+  color: #989cb0;
+  max-width: 170px;
+}
+
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-box {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #e2e6f2;
+  border-radius: 10px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.social-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.phone {
+  font-size: 20px;
+  font-weight: bold;
+  color: #252636;
+  white-space: nowrap;
+}
+
+.callback-btn {
+  background: #27b16b;
+  color: #ffffff;
+  border: none;
+  padding: 15px 28px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 30px 8px 30px 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.callback-btn:hover {
+  background: #20995b;
+}
+
+.callback-btn .btn-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  display: block;
+}
+
+.nav-bar {
+  background: #f7f8fc;
+  border-top: 1px solid #eceef5;
+}
+
+.nav-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-item {
+  font-size: 16px;
+  color: #7c8094;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-item:hover {
+  color: #252636;
+}
+
+.nav-item.active {
+  color: #3b4eff;
+  font-weight: 500;
+}
+
+.mobile-buttons {
+  display: none;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-phone-btn {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 32px 8px 32px 32px;
+  background: #27b16b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mobile-phone-btn img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: block;
+}
+
+.mobile-menu-btn {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 32px 8px 32px 32px;
+  background: #ffd43b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mobile-menu-btn img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 500px) {
+  .right-side,
+  .nav-bar {
+    display: none;
+  }
+
+  .mobile-buttons {
+    display: flex;
+  }
+
+  .header-top {
+    padding: 12px 16px;
+  }
+
+  .left-side {
+    gap: 12px;
+  }
+
+  .logo-box {
+    width: 120px;
+    height: 44px;
+  }
+
+  .slogan {
+    font-size: 12.5px;
+    max-width: 140px;
+  }
+
+  .mobile-phone-btn,
+  .mobile-menu-btn {
+    width: 54px;
+    height: 54px;
+  }
+
+  .mobile-phone-btn img,
+  .mobile-menu-btn img {
+    width: 22px;
+    height: 22px;
+  }
+}
